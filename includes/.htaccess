@@ -1,0 +1,2 @@
+RewriteEngine On
+RewriteRule ^produk/([a-zA-Z0-9_-]+)/?$ detail.php?slug=$1 [L]

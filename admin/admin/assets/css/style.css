@@ -1,0 +1,82 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background: #fffbe6;
+  margin: 0;
+  padding: 0;
+}
+
+/* LOGIN */
+.login-container {
+  max-width: 400px;
+  margin: 120px auto;
+  padding: 30px;
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.login-container h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.login-container input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+}
+
+.login-container button {
+  background-color: #ffc107;
+  border: none;
+  color: #333;
+  padding: 12px 30px;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-container button:hover {
+  background-color: #ffda6b;
+}
+
+/* DASHBOARD */
+.navbar {
+  background-color: #ffe066;
+  padding: 15px 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logout-btn {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+  background: #fff;
+  padding: 6px 12px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.content {
+  padding: 30px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  margin: 15px 0;
+}
+
+.card a {
+  text-decoration: none;
+  color: #007bff;
+  font-weight: 500;
+}
